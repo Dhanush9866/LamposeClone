@@ -4,7 +4,7 @@ import { Property } from '../types/property';
 import COLORS from '../constants/colors';
 import { RADIUS, SHADOWS, SPACING } from '../constants/theme';
 import AmenityChip from './AmenityChip';
-import { Star, MapPin, Heart, CheckCircle2, AlertCircle } from 'lucide-react-native';
+import { Star, MapPin, Heart, CheckCircle2, AlertCircle } from './Icons';
 
 interface PropertyCardProps {
   property: Property;

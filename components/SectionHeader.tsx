@@ -2,7 +2,7 @@ import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import COLORS from '../constants/colors';
 import { SPACING } from '../constants/theme';
-import { ChevronRight } from 'lucide-react-native';
+import { ChevronRight } from './Icons';
 
 interface SectionHeaderProps {
   title: string;

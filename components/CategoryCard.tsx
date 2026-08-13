@@ -3,7 +3,7 @@ import { View, Text, TouchableOpacity, Image, StyleSheet } from 'react-native';
 import { CategoryInfo } from '../types/property';
 import COLORS from '../constants/colors';
 import { RADIUS, SHADOWS, SPACING } from '../constants/theme';
-import { Home, Building2, DoorClosed, Bed, ChevronRight } from 'lucide-react-native';
+import { Home, Building2, DoorClosed, Bed, ChevronRight } from './Icons';
 
 interface CategoryCardProps {
   category: CategoryInfo;

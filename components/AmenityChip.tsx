@@ -15,7 +15,7 @@ import {
   Lock,
   Dumbbell,
   BookOpen
-} from 'lucide-react-native';
+} from './Icons';
 
 interface AmenityChipProps {
   name: string;

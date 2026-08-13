@@ -2,7 +2,7 @@ import React from 'react';
 import { View, TextInput, TouchableOpacity, Text, StyleSheet } from 'react-native';
 import COLORS from '../constants/colors';
 import { RADIUS, SHADOWS, SPACING } from '../constants/theme';
-import { Search, SlidersHorizontal, X } from 'lucide-react-native';
+import { Search, SlidersHorizontal, X } from './Icons';
 
 interface SearchBarProps {
   value: string;
